@@ -1,1 +1,1 @@
-We are still working on a list of features
+We are still working on a list of features, come back later or in the meantime join our [discord](https://discord.gg/efJZfYeAKD).
