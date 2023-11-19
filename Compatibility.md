@@ -3,7 +3,7 @@ This compilation includes games known to run through Apple's Game Porting Toolki
 > NOTE: Playability Rating Unknown means the game is able to be plaid but has not been benchmarked very well.
 
 ## How does the launcher itself perform?
-My current benchmarks hit around 150MB in the library, while home sits at approximately 100MB during onboarding. Everything else stays at a max of around 55MB. About size the launcher itself is pretty small while GPTK is only 1.8GB and 600mb compressed.
+My current benchmarks hit around 150MB RAM in the library, while home sits at approximately 100MB RAM during onboarding. Everything else stays at a max of around 55MB RAM. About size the launcher itself is pretty small while GPTK is only 1.8GB and 600mb compressed.
 > NOTE: Keep in mind this is a unoptimised test so things can only get better.
 ***
 
