@@ -1,10 +1,9 @@
 # What games can you play with on Mythic?
-This compilation includes games known to run through Apple's Game Porting Toolkit, while many more potentially compatible games remain untested by the community and we keep on improving Mythic and updating GPTK, comprising a list with confirmed playability ratings such as perfect, playable with minor issues, or barely playable. 
-> NOTE: Playability Rating Unknown means the game is able to be plaid but has not been benchmarked very well.
+This compilation includes games known to run through Apple's Game Porting Toolkit, while many more potentially compatible games remain untested by the community. We continue to improve Mythic and update GPTK, comprising a list with confirmed playability ratings such as perfect, playable with minor issues, or barely playable.
 
 ## How does the launcher itself perform?
-My current benchmarks hit around 150MB RAM in the library, while home sits at approximately 100MB RAM during onboarding. Everything else stays at a max of around 55MB RAM. About size the launcher itself is pretty small while GPTK is only 1.8GB and 600mb compressed.
-> NOTE: Keep in mind this is a unoptimised test so things can only get better.
+My current benchmarks indicate around 150MB of RAM usage in the library, while home hovers at approximately 100MB of RAM during onboarding. Everything else remains at a maximum of around 55MB of RAM. As for size, the launcher itself is relatively small, while GPTK is only 1.8GB uncompressed and 600MB when compressed.
+> NOTE: Please bear in mind that this is an unoptimized test, so improvements are likely.
 ***
 
 | Game Name                                | Playability Rating | Notes and Fixes                                                                                                  |
@@ -75,43 +74,43 @@ My current benchmarks hit around 150MB RAM in the library, while home sits at ap
 | Vampyr                                   | Playable           |                                                                                                                  |
 | Warframe                                 | Perfect            | In order to get the game’s installer/launcher to work, you must add “dwrite (disabled)” to library overrides in winecfg |
 | XIII                                     | Perfect            |                                                                                                                  |
-| AnimA: Reign of Darkness                 | Unknown            |                                                                                                                 |
-| ARK: Survival Evolved                    | Unknown            |                                                                                                                  |
-| Assassins Creed 3 Remastered             | Unknown            |                                                                                                                  |
-| Atomic Heart                             | Unknown            |                                                                                                                  |
-| Blood: Fresh Supply                      | Unknown            |                                                                                                                  |
-| Borderlands 3                            | Unknown            |                                                                                                                  |
-| Brick Rigs                               | Unknown            |                                                                                                                  |
-| Cultic                                   | Unknown            |                                                                                                                  |
-| Cuphead                                  | Unknown            |                                                                                                                  |
-| Dead Space Remake                        | Unknown            |                                                                                                                  |
-| Dread Templar                            | Unknown            |                                                                                                                  |
-| Duke Nukem 3D HRP (eduke32)              | Unknown            |                                                                                                                  |
-| Dying Light 2                            | Unknown            | Needs AVX fix.                                                                                                   |
-| Five Nights At Freddy’s Security Breach  | Unknown            |                                                                                                                  |
-| Friends vs. Friends                      | Unknown            |                                                                                                                  |
-| Gloomwood                                | Unknown            |                                                                                                                  |
-| Going Medieval                           | Unknown            |                                                                                                                  |
-| Green Hell                               | Unknown            |                                                                                                                  |
-| Guilty Gear Strive                       | Unknown            |                                                                                                                  |
-| Halo 3 (MCC)                             | Unknown            | Master Chief Collection – no multiplayer due to EAC.                                                               |
-| Halo Reach (MCC)                         | Unknown            |                                                                                                                  |
-| Hatsune Miku: Project DIVA Mega Mix+     | Unknown            | Works with Retina mode; DivaModLoader and DivaNoSpy recommended run Steam with WINEDEBUG=-all WINEESYNC=0 • WINEDLLOVERRIDES=”dinput8.dll=n,b” may randomly crash at the title screen: use IntroPatch as a workaround |
-| Infinity Racer XD                        | Unknown            |                                                                                                                  |
-| Kena: Bridge of Spirits                  | Unknown            |                                                                                                                  |
-| Only Up!                                 | Unknown            |                                                                                                                  |
-| People Playground                        | Unknown            |                                                                                                                  |
-| PowerSlave Exhumed                       | Unknown            |                                                                                                                  |
-| Prodeus                                  | Unknown            |                                                                                                                  |
-| Project Warlock                          | Unknown            |                                                                                                                  |
-| QUBE 2                                   | Unknown            |                                                                                                                  |
-| Ready or Not                             | Unknown            |                                                                                                                  |
-| Scarlet Nexus                            | Unknown            |                                                                                                                  |
-| Sonic GT                                 | Unknown            |                                                                                                                  |
-| Sonic illusions                          | Unknown            |                                                                                                                  |
-| Sonic Omens                              | Unknown            |                                                                                                                  |
-| Sonic Project ’06                        | Unknown            |                                                                                                                  |
-| Spider-Man Miles Morales                 | Unknown            | Requires Windows version fix.                                                                                     |
-| SpongeBob SquarePants: The Cosmic Shake  | Unknown            |                                                                                                                  |
-| Tiny Tina Wonderlands                    | Unknown            |                                                                                                                  |
-| WRATH: Aeon of Ruin                      | Unknown            |                                                                                                                  |
+| AnimA: Reign of Darkness                 | Runs               |                                                                                                                 |
+| ARK: Survival Evolved                    | Runs               |                                                                                                                  |
+| Assassins Creed 3 Remastered             | Runs               |                                                                                                                  |
+| Atomic Heart                             | Runs               |                                                                                                                  |
+| Blood: Fresh Supply                      | Runs               |                                                                                                                  |
+| Borderlands 3                            | Runs               |                                                                                                                  |
+| Brick Rigs                               | Runs               |                                                                                                                  |
+| Cultic                                   | Runs               |                                                                                                                  |
+| Cuphead                                  | Runs               |                                                                                                                  |
+| Dead Space Remake                        | Runs               |                                                                                                                  |
+| Dread Templar                            | Runs               |                                                                                                                  |
+| Duke Nukem 3D HRP (eduke32)              | Runs               |                                                                                                                  |
+| Dying Light 2                            | Runs               | Needs AVX fix.                                                                                                   |
+| Five Nights At Freddy’s Security Breach  | Runs               |                                                                                                                  |
+| Friends vs. Friends                      | Runs               |                                                                                                                  |
+| Gloomwood                                | Runs               |                                                                                                                  |
+| Going Medieval                           | Runs               |                                                                                                                  |
+| Green Hell                               | Runs               |                                                                                                                  |
+| Guilty Gear Strive                       | Runs               |                                                                                                                  |
+| Halo 3 (MCC)                             | Runs               | Master Chief Collection – no multiplayer due to EAC.                                                               |
+| Halo Reach (MCC)                         | Runs               |                                                                                                                  |
+| Hatsune Miku: Project DIVA Mega Mix+     | Runs               | Works with Retina mode; DivaModLoader and DivaNoSpy recommended run Steam with WINEDEBUG=-all WINEESYNC=0 • WINEDLLOVERRIDES=”dinput8.dll=n,b” may randomly crash at the title screen: use IntroPatch as a workaround |
+| Infinity Racer XD                        | Runs               |                                                                                                                  |
+| Kena: Bridge of Spirits                  | Runs               |                                                                                                                  |
+| Only Up!                                 | Runs               |                                                                                                                  |
+| People Playground                        | Runs               |                                                                                                                  |
+| PowerSlave Exhumed                       | Runs               |                                                                                                                  |
+| Prodeus                                  | Runs               |                                                                                                                  |
+| Project Warlock                          | Runs               |                                                                                                                  |
+| QUBE 2                                   | Runs               |                                                                                                                  |
+| Ready or Not                             | Runs               |                                                                                                                  |
+| Scarlet Nexus                            | Runs               |                                                                                                                  |
+| Sonic GT                                 | Runs               |                                                                                                                  |
+| Sonic illusions                          | Runs               |                                                                                                                  |
+| Sonic Omens                              | Runs               |                                                                                                                  |
+| Sonic Project ’06                        | Runs               |                                                                                                                  |
+| Spider-Man Miles Morales                 | Runs               | Requires Windows version fix.                                                                                     |
+| SpongeBob SquarePants: The Cosmic Shake  | Runs               |                                                                                                                  |
+| Tiny Tina Wonderlands                    | Runs               |                                                                                                                  |
+| WRATH: Aeon of Ruin                      | Runs               |                                                                                                                  
