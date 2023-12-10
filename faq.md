@@ -1,0 +1,9 @@
+<details>
+<summary>Question?</summary>
+Answer.
+</details>
+<hr>
+<details>
+<summary>Question?</summary>
+Answer.
+</details>
